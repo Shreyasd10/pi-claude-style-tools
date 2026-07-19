@@ -1,0 +1,56 @@
+{
+  "name": "@shreyasdevadiga/pi-claude-style-tools",
+  "version": "0.1.0",
+  "description": "Slim Claude Code-style tool rows for Pi \u2014 built-in tools, ctx_*/custom generic rendering, edit/write diffs, grouping, and spinner",
+  "author": "shreyasdevadiga",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shreyasd10/pi-claude-style-tools.git"
+  },
+  "homepage": "https://github.com/Shreyasd10/pi-claude-style-tools#readme",
+  "bugs": {
+    "url": "https://github.com/Shreyasd10/pi-claude-style-tools/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "claude-code",
+    "tool-renderer",
+    "tool-groups",
+    "shiki",
+    "diff"
+  ],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@shikijs/cli": "^4.0.2",
+    "diff": "^9.0.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts",
+      "./src/spinner.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
